@@ -38,6 +38,17 @@ a {
 /* ----------------------------------------------------------
    PROJECT PAGE
    ---------------------------------------------------------- */
+.project-participation-link {
+  color: #237334;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.project-participation-link:hover,
+.project-participation-link:focus-visible {
+  color: #184f24;
+}
+
 .project-banner-image {
   display: block;
   width: 100%;
