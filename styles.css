@@ -1,54 +1,25 @@
-/* ==========================================================
-   ElmNET – complete website stylesheet
-   Replace the entire existing styles.css with this file.
-   ========================================================== */
-
+/* ElmNET: shared, responsive website styles. */
 :root {
   --elmnet-radius: 0.65rem;
   --elmnet-border: #d9dee3;
   --elmnet-panel-bg: #ffffff;
   --elmnet-muted-bg: #f7f8f9;
   --elmnet-text: #212529;
-  --elmnet-muted-text: #5f6872;
+  --elmnet-muted-text: #58616a;
+  --elmnet-link: #075bc7;
 }
 
-body {
-  color: var(--elmnet-text);
+body { color: var(--elmnet-text); }
+main.content { max-width: 1400px; }
+h1, h2, h3 { scroll-margin-top: 5rem; }
+img { max-width: 100%; }
+a { text-underline-offset: 0.16em; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--elmnet-link);
+  outline-offset: 3px;
 }
 
-main.content {
-  max-width: 1400px;
-}
-
-h1,
-h2,
-h3 {
-  scroll-margin-top: 5rem;
-}
-
-img {
-  max-width: 100%;
-}
-
-a {
-  text-underline-offset: 0.16em;
-}
-
-
-/* ----------------------------------------------------------
-   PROJECT PAGE
-   ---------------------------------------------------------- */
-.project-participation-link {
-  color: #237334;
-  font-weight: 700;
-  text-decoration: underline;
-}
-
-.project-participation-link:hover,
-.project-participation-link:focus-visible {
-  color: #184f24;
-}
-
+/* Project */
 .project-banner-image {
   display: block;
   width: 100%;
@@ -58,194 +29,104 @@ a {
   object-position: center;
   border-radius: var(--elmnet-radius);
 }
-
-/*
-  Large logo boxes crop excessive transparent/white margins
-  inside the original PNG files. This makes the actual logos
-  visibly much larger without overlap.
-*/
+h1.project-title {
+  width: 100%;
+  margin: 0 auto 2.4rem;
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+  line-height: 1.22;
+  text-align: center;
+  text-wrap: balance;
+}
+h1.project-title strong { font-weight: 800; }
+.project-participation-link {
+  color: var(--elmnet-link);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.project-participation-link:hover,
+.project-participation-link:focus-visible { color: #064696; }
 .project-logos {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.5rem;
-  width: 100%;
-  margin: 3rem 0 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin: 3rem 0 1rem;
   align-items: center;
 }
-
 .project-logo-box {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  height: 200px;
-  overflow: hidden;
+  min-width: 0;
+  height: 170px;
 }
-
 .project-logo-box img {
   display: block;
   width: 100%;
   height: 100%;
-  max-width: none;
   object-fit: contain;
-  object-position: center;
-  transform: scale(0.9);
 }
 
-.project-logo-box-left img {
-  transform-origin: left center;
-}
-
-.project-logo-box-right img {
-  transform-origin: right center;
-}
-
-
-/* ----------------------------------------------------------
-   PARTICIPATION PAGE
-   ---------------------------------------------------------- */
-
+/* Participation and Contact: fraction columns include the gap. */
 .participation-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(300px, 38%);
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
   gap: 2rem;
   align-items: center;
 }
-
-.participation-text {
-  min-width: 0;
-  align-self: center;
-  line-height: 1.45;
-}
-
-.participation-text p {
-  margin-top: 0;
-  margin-bottom: 0.85rem;
-}
-
+.participation-text, .contact-text { min-width: 0; }
+.participation-text { line-height: 1.6; }
+.participation-text p { margin: 0 0 1rem; }
+.participation-text p:last-child { margin-bottom: 0; }
 .participation-media {
   display: flex;
-  min-height: 100%;
   align-items: center;
   justify-content: center;
+  min-width: 0;
 }
-
 .participation-image {
   display: block;
   width: 100%;
-  height: 100%;
-  min-height: 300px;
+  height: auto;
+  max-height: 440px;
   object-fit: contain;
-  object-position: center;
   border-radius: var(--elmnet-radius);
 }
-
-/* Compatibility with an older Participation version. */
-.participation-float {
-  float: right;
-  display: block;
-  width: 36%;
-  max-width: 460px;
-  max-height: 420px;
-  margin: 0 0 1.25rem 2rem;
-  object-fit: contain;
-  object-position: center;
-  border-radius: var(--elmnet-radius);
-}
-
-.participation-clear {
-  clear: both;
-}
-
-
-/* ----------------------------------------------------------
-   CONTACT PAGE
-   ---------------------------------------------------------- */
-
 .contact-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
   gap: 2rem;
   align-items: start;
 }
-
-.contact-text {
-  min-width: 0;
-}
-
-.contact-text h2 {
-  margin-top: 0;
-}
-
+.contact-text h2 { margin-top: 0; }
+.contact-text a { overflow-wrap: anywhere; }
 .contact-image {
   display: block;
   width: 100%;
   height: 300px;
   object-fit: cover;
-  object-position: center;
   border-radius: var(--elmnet-radius);
 }
 
-/* Compatibility with an older Contact version. */
-.contact-float {
-  float: right;
-  display: block;
-  width: 30%;
-  max-width: 320px;
-  max-height: 380px;
-  margin: 0 0 1.25rem 2rem;
-  object-fit: cover;
-  object-position: center;
-  border-radius: var(--elmnet-radius);
-}
-
-.contact-clear {
-  clear: both;
-}
-
-
-/* ----------------------------------------------------------
-   DATA PAGE: MAP AND EXTERNAL LAYER PANEL
-   ---------------------------------------------------------- */
-
-.elmnet-map-layout,
-.elmnet-map-grid {
-  align-items: start;
-}
-
-.elmnet-map-column {
-  min-width: 0;
-}
-
+/* Map and external layer controls */
+.elmnet-map-layout { align-items: start; }
+.elmnet-map-column, .elmnet-layer-column { min-width: 0; }
 .elmnet-map-column .leaflet,
 .elmnet-map-column .html-widget {
   width: 100% !important;
   border-radius: var(--elmnet-radius);
   overflow: hidden;
 }
-
 .elmnet-map-column .leaflet-container {
   background: #ffffff;
   border: 1px solid var(--elmnet-border);
-  border-radius: var(--elmnet-radius);
 }
-
-.elmnet-layer-column {
-  min-width: 0;
-}
-
 #elmnet-layer-panel {
   position: sticky;
   top: 5.5rem;
   width: 100%;
-  padding: 0;
   color: var(--elmnet-text);
 }
-
-#elmnet-layer-panel:empty {
-  display: none;
-}
-
+#elmnet-layer-panel:empty { display: none; }
 #elmnet-layer-panel .leaflet-control,
 #elmnet-layer-panel .leaflet-control-layers,
 .elmnet-external-layers {
@@ -256,81 +137,67 @@ a {
   box-sizing: border-box;
   box-shadow: none !important;
 }
-
 .elmnet-external-layers {
-  padding: 0.9rem 1rem 1rem;
-  overflow: visible;
+  padding: 1rem;
   background: var(--elmnet-panel-bg);
   border: 1px solid var(--elmnet-border);
   border-radius: var(--elmnet-radius);
 }
-
-.elmnet-external-layers .leaflet-control-layers-list {
-  display: block !important;
-  margin: 0;
-}
-
-.elmnet-external-layers .leaflet-control-layers-overlays {
-  display: block;
-}
-
 .elmnet-layer-section + .elmnet-layer-section {
-  margin-top: 1rem;
-  padding-top: 0.9rem;
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
   border-top: 1px solid var(--elmnet-border);
 }
-
 .elmnet-layer-section h3 {
-  margin: 0 0 0.55rem;
+  margin: 0 0 0.35rem;
   font-size: 1rem;
   font-weight: 700;
-  line-height: 1.25;
+  line-height: 1.35;
 }
-
+.elmnet-layer-source {
+  display: block;
+  margin: 0 0 0.6rem;
+  color: var(--elmnet-link);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
 .elmnet-layer-option {
   display: grid !important;
   grid-template-columns: 1.05rem 1.4rem minmax(0, 1fr);
   gap: 0.5rem;
   align-items: center;
   width: 100%;
+  min-height: 36px;
   margin: 0;
-  padding: 0.28rem 0;
+  padding: 0.3rem 0;
   cursor: pointer;
-  font-size: 0.92rem;
-  line-height: 1.25;
+  font-size: 0.9rem;
+  line-height: 1.35;
   white-space: normal;
 }
-
 .elmnet-layer-option input {
   width: 1rem;
   height: 1rem;
   margin: 0;
+  accent-color: var(--elmnet-link);
 }
-
-.elmnet-layer-label {
-  min-width: 0;
-}
-
+.elmnet-layer-label { min-width: 0; }
 .elmnet-layer-symbol {
   display: inline-block;
   justify-self: center;
   box-sizing: border-box;
-  flex: 0 0 auto;
 }
-
 .elmnet-symbol-square {
   width: 0.9rem;
   height: 0.9rem;
   background: var(--elmnet-symbol-color);
   border: 1px solid rgba(0, 0, 0, 0.2);
 }
-
 .elmnet-symbol-line {
   width: 1.25rem;
   height: 0;
   border-top: 3px solid var(--elmnet-symbol-color);
 }
-
 .elmnet-symbol-dot {
   width: 0.92rem;
   height: 0.92rem;
@@ -338,7 +205,6 @@ a {
   border: 2px solid var(--elmnet-symbol-border, #000000);
   border-radius: 50%;
 }
-
 .elmnet-symbol-cross {
   width: 1.2rem;
   height: 1.2rem;
@@ -349,243 +215,54 @@ a {
   text-align: center;
   -webkit-text-stroke: 1px #000000;
 }
-
-.elmnet-external-layers .leaflet-control-layers-separator {
-  display: none;
-}
-
-.leaflet-control-zoom a {
-  text-decoration: none;
-}
-
-.leaflet-popup-content {
-  margin: 0.8rem 1rem;
-  line-height: 1.35;
-}
-
-
-/* ----------------------------------------------------------
-   RESPONSIVE LAYOUT
-   ---------------------------------------------------------- */
-
-@media (max-width: 1199.98px) {
-  #elmnet-layer-panel {
-    position: static;
-    top: auto;
-    margin-top: 1rem;
-  }
-
-  .project-logo-box {
-    height: 170px;
-  }
-
-  .project-logo-box img {
-    transform: scale(1.55);
-  }
-}
-
-@media (max-width: 900px) {
-  .contact-layout,
-  .participation-layout {
-    grid-template-columns: minmax(0, 1fr) 280px;
-    gap: 1.5rem;
-  }
-
-  .participation-image {
-    min-height: 280px;
-  }
-
-  .project-logo-box {
-    height: 140px;
-  }
-
-  .project-logo-box img {
-    transform: scale(1.45);
-  }
-}
-
-@media (max-width: 767.98px) {
-  .project-banner-image {
-    height: 180px;
-  }
-
-  .contact-layout,
-  .participation-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .contact-image,
-  .participation-image {
-    width: 100%;
-    max-width: 520px;
-    margin: 0 auto;
-  }
-
-  .contact-image {
-    height: 300px;
-  }
-
-  .participation-media {
-    min-height: 0;
-  }
-
-  .participation-image {
-    height: auto;
-    min-height: 0;
-    max-height: none;
-    object-fit: contain;
-  }
-
-  .contact-float,
-  .participation-float {
-    float: none;
-    width: 100%;
-    max-width: 520px;
-    margin: 0 auto 1.5rem;
-  }
-
-  .project-logos {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-
-  .project-logo-box {
-    height: 140px;
-  }
-
-  .project-logo-box img {
-    transform: scale(1.4);
-    transform-origin: center;
-  }
-
-  #elmnet-layer-panel {
-    margin-top: 1rem;
-  }
-
-  .elmnet-external-layers {
-    padding: 0.85rem 0.9rem;
-  }
-}
-
-@media (max-width: 575.98px) {
-  .project-banner-image {
-    height: 150px;
-  }
-
-  .project-logo-box {
-    height: 110px;
-  }
-
-  .project-logo-box img {
-    transform: scale(1.3);
-  }
-
-  .contact-image {
-    height: 260px;
-  }
-
-  .elmnet-layer-option {
-    grid-template-columns: 1rem 1.25rem minmax(0, 1fr);
-    gap: 0.42rem;
-    font-size: 0.88rem;
-  }
-}
-
-
-h1.project-title {
-  font-size: 2rem !important;
-  white-space: nowrap;
-  line-height: 1.15;
-}
-
-@media (max-width: 900px) {
-  h1.project-title {
-    font-size: 1.8rem !important;
-    white-space: normal;
-  }
-}
-
-
-
-/* Participation: schmalere Textspalte links, größeres vollständiges Bild rechts */
-
-.participation-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 52%) minmax(380px, 48%);
-  gap: 1.3rem;
-  align-items: center;
-}
-
-.participation-text {
-  align-self: center;
-  line-height: 1.45;
-}
-
-.participation-text p {
-  margin-top: 0;
-  margin-bottom: 0.85rem;
-}
-
-.participation-media {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.participation-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 380px;
-  object-fit: contain;
-  object-position: center;
-  border-radius: 0.65rem;
-}
-
-@media (max-width: 767.98px) {
-  .participation-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .participation-image {
-    width: 100%;
-    max-width: 560px;
-    max-height: 340px;
-    margin: 0 auto;
-  }
-}
-
-
-
-
-
-h1.project-title {
-  width: 100%;
-  margin: 0 auto 2.4rem;
-  font-size: 2.3rem !important;
-  line-height: 1.18;
-  text-align: center;
-  text-wrap: balance;
-  white-space: normal;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.2em;
-}
-
-h1.project-title strong {
-  font-weight: 800;
-}
-
-@media (max-width: 767.98px) {
-  h1.project-title {
-    font-size: 1.95rem !important;
-  }
-}
-
-/* Master switch for all environmental zones */
 .elmnet-zone-master {
   margin-bottom: 0.35rem !important;
   padding-bottom: 0.5rem !important;
   border-bottom: 1px solid var(--elmnet-border);
   font-weight: 700;
+}
+.leaflet-control-zoom a { text-decoration: none; }
+.leaflet-popup-content { margin: 0.8rem 1rem; line-height: 1.4; }
+.elmnet-map-sources {
+  margin-top: 1.25rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--elmnet-border);
+  color: var(--elmnet-muted-text);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.elmnet-map-sources p { margin-bottom: 0.65rem; }
+.elmnet-map-sources [id] { scroll-margin-top: 5rem; }
+
+/* Tablet: controls below the map, in three columns when space permits. */
+@media (max-width: 1199.98px) {
+  #elmnet-layer-panel { position: static; margin-top: 1rem; }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .elmnet-external-layers {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .elmnet-layer-section + .elmnet-layer-section {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+/* Phone: compact map, readable single-column content and touch targets. */
+@media (max-width: 767.98px) {
+  .project-banner-image { height: 170px; }
+  .project-logos { gap: 1.5rem; grid-template-columns: 1fr; }
+  .project-logo-box { height: 130px; }
+  .project-logo-box img { max-width: 340px; }
+  .participation-layout, .contact-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+  .participation-image { max-height: 380px; }
+  .contact-image { max-width: 480px; height: 280px; margin: 0 auto; }
+  .elmnet-map-column .leaflet,
+  .elmnet-map-column .html-widget { height: clamp(360px, 65svh, 560px) !important; }
+  .elmnet-layer-option { min-height: 44px; }
+  .leaflet-control-zoom a { width: 40px; height: 40px; line-height: 40px; }
 }

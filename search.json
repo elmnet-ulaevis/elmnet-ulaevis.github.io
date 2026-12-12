@@ -14,11 +14,18 @@
     "text": "University of Greifswald\nGreifswald, Germany\nEmail: burger.a@posteo.de\nUniversity of Greifswald\nFor questions concerning ElmNET, participation, available tree-ring data, or potential study sites, please get in touch."
   },
   {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "Data",
+    "section": "",
+    "text": "Caudullo G., Welk E., San-Miguel-Ayanz J., 2017. Chorological maps for the main European woody species. Data in Brief, 12: 662–666. https://doi.org/10.1016/j.dib.2017.05.007.\nEuropean Environment Agency (EEA), 2020. Environmental zones 2018, version 1.0, June 2020. CC BY 4.0. Based on Metzger M.J., 2018. The Environmental Stratification of Europe [dataset]. University of Edinburgh. https://doi.org/10.7488/ds/2356.\nMetzger M.J., Bunce R.G.H., Jongman R.H.G., Mücher C.A., Watkins J.W., 2005. A climatic stratification of the environment of Europe. Global Ecology and Biogeography, 14: 549–563. https://doi.org/10.1111/j.1466-822X.2005.00190.x.\nFor display, selected environmental zones are grouped into five layers, spatially aggregated, and clipped to the mapped native range. Country boundaries: Natural Earth (public domain)."
+  },
+  {
     "objectID": "index.html#project",
     "href": "index.html#project",
     "title": "\nElmNET: A Europe-wide Dendroecological Network for Ulmus laevis Pall.\n",
     "section": "Project",
-    "text": "Project\nThis ILTER-funded project establishes a Europe-wide tree-ring network for Ulmus laevis to advance dendroecological research and strengthen the evidence base for monitoring, conservation, and forest management.\nElmNET will provide a harmonized dataset for assessing growth, vitality, and climate sensitivity across the species’ distribution range. Participation"
+    "text": "Project\nThis ILTER-funded project establishes a Europe-wide tree-ring network for Ulmus laevis to advance dendroecological research and strengthen the evidence base for monitoring, conservation, and forest management.\nElmNET will provide a harmonized dataset for assessing growth, vitality, and climate sensitivity across the species’ distribution range. Join ElmNET — contribute tree-ring data or help sample new sites."
   },
   {
     "objectID": "index.html#background",
@@ -40,12 +47,5 @@
     "title": "Participation",
     "section": "",
     "text": "We actively welcome collaboration with researchers, institutions, and tree-ring laboratories throughout the distribution range of Ulmus laevis.\nContributions may consist of previously measured tree-ring series or newly collected increment cores. Sites from underrepresented regions and environmentally unusual locations, particularly dry sites, are especially valuable for the network.\nAt least 15 sampled trees per site are required, ideally accompanied by metadata and stand information.\nResearchers interested in contributing data or sampling additional sites are invited to contact the project coordinator.\n\n\n\n\n\n\nElm species identification (guide in German):\nIdentification guide for the three native elm species"
-  },
-  {
-    "objectID": "data.html#distribution-data-source",
-    "href": "data.html#distribution-data-source",
-    "title": "Data",
-    "section": "Distribution data source",
-    "text": "Distribution data source\nThe distribution layers for Ulmus laevis (native range, isolated populations, and introduced / naturalized occurrences) are based on:\nCaudullo G., Welk E., San-Miguel-Ayanz J., 2017. Chorological maps for the main European woody species. Data in Brief, 12: 662–666. https://doi.org/10.1016/j.dib.2017.05.007."
   }
 ]
