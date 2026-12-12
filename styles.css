@@ -8,6 +8,7 @@
   --elmnet-text: #263a32;
   --elmnet-muted-text: #596960;
   --elmnet-link: #075bc7;
+  --elmnet-reading-width: 78ch;
 }
 
 body {
@@ -44,25 +45,17 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 h1.project-title { margin: 0; line-height: 1.2; text-wrap: balance; }
 h1.project-title strong { display: block; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: clamp(3rem, 6vw, 4.2rem); font-weight: 750; letter-spacing: -0.055em; }
 h1.project-title span { display: block; max-width: 36ch; margin: 0.55rem auto 0; font-size: clamp(1.55rem, 3vw, 2.2rem); font-weight: 400; }
-.project-intro { max-width: 78ch; margin: 0 auto; font-size: 1.06rem; line-height: 1.8; }
+.project-intro { max-width: var(--elmnet-reading-width); margin: 0 auto; }
 .project-participation-link { color: var(--elmnet-link); font-size: 1.08em; font-weight: 700; white-space: nowrap; }
 .project-participation-link:hover, .project-participation-link:focus-visible { color: #064696; }
-.research-context { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.65fr); gap: 3rem; margin-top: 3.5rem; padding-top: 2.8rem; border-top: 1px solid var(--elmnet-border); }
-.section-heading h2 { margin-top: 0; }
-.context-copy { min-width: 0; }
-.context-copy p:last-child { margin-bottom: 0; }
-.featured-paper { margin-top: 3.2rem; padding: 1.8rem 0; border-top: 1px solid var(--elmnet-border); border-bottom: 1px solid var(--elmnet-border); }
-.featured-paper h2 { max-width: 65ch; margin-top: 0; font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.4; }
-.featured-paper p { max-width: 78ch; }
-.featured-paper .paper-meta { margin-bottom: 0.9rem; color: var(--elmnet-muted-text); font-size: 0.85rem; }
-.featured-paper p:last-child { margin-bottom: 0; }
-.priorities-section { margin-top: 3.2rem; padding: 2.2rem; border-radius: var(--elmnet-radius); background: var(--elmnet-muted-bg); }
-.priorities-section h2 { margin-top: 0; max-width: 30ch; }
-.research-goals ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 2.4rem; list-style: none; padding: 0; margin: 1.7rem 0 0; counter-reset: goals; }
-.research-goals li { min-width: 0; margin: 0; padding-top: 0.85rem; border-top: 1px solid #c5d5c9; counter-increment: goals; font-size: 0.95rem; line-height: 1.65; }
-.research-goals li::before { content: counter(goals, decimal-leading-zero); display: block; margin-bottom: 0.45rem; color: #546f5c; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; }
-.research-goals strong { font-weight: 700; }
-.research-goals li p { margin: 0; }
+.project-section { max-width: var(--elmnet-reading-width); margin: 2.4rem auto 0; padding-top: 2rem; border-top: 1px solid var(--elmnet-border); }
+.project-section h2 { margin-top: 0; margin-bottom: 1rem; }
+.project-section p:last-child { margin-bottom: 0; }
+.project-section ol { margin: 0; padding-left: 1.4rem; }
+.project-section li { padding-left: 0.3rem; margin-bottom: 0.8rem; }
+.project-section li:last-child { margin-bottom: 0; }
+.reference-meta { color: var(--elmnet-muted-text); font-size: 0.88rem; line-height: 1.6; }
+.reference-meta p:last-child { margin-bottom: 0; }
 .project-logos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; margin: 2.8rem 0 0.8rem; padding: 1rem 2rem; align-items: center; }
 .project-logo-box { display: flex; align-items: center; justify-content: center; min-width: 0; height: 145px; }
 .project-logo-box img { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -75,14 +68,8 @@ h1.project-title span { display: block; max-width: 36ch; margin: 0.55rem auto 0;
 .participation-text p:last-child { margin-bottom: 0; }
 .participation-media, .contact-media { display: flex; align-items: center; justify-content: center; min-width: 0; }
 .participation-image { display: block; width: 100%; height: auto; max-height: 560px; object-fit: contain; border-radius: var(--elmnet-radius); }
-.sampling-note { margin: 1.5rem 0; padding: 1rem 1.2rem; border-left: 3px solid #56785e; border-radius: 0 0.5rem 0.5rem 0; background: var(--elmnet-muted-bg); font-size: 0.95rem; }
-.sampling-note p:last-child { margin-bottom: 0; }
 .text-action { font-weight: 650; }
-.field-resource { margin-top: 2.8rem; padding: 1.4rem 1.6rem; background: #f7f8f5; border: 1px solid var(--elmnet-border); border-radius: var(--elmnet-radius); }
-.field-resource p { margin-bottom: 0.45rem; }
-.field-resource p:last-child { margin-bottom: 0; }
 .contact-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; }
-.contact-text { padding: 2rem; border: 1px solid var(--elmnet-border); border-radius: var(--elmnet-radius); }
 .contact-text h2 { margin-top: 0; }
 .contact-text a { overflow-wrap: anywhere; }
 .contact-email { display: inline-block; margin: 0.3rem 0; font-size: 1.13em; font-weight: 650; }
@@ -123,9 +110,7 @@ h1.project-title span { display: block; max-width: 36ch; margin: 0.55rem auto 0;
   .elmnet-layer-section + .elmnet-layer-section { margin-top: 0; padding-top: 0; border-top: 0; }
 }
 @media (max-width: 900px) {
-  .research-context { gap: 2rem; }
   .participation-layout, .contact-layout { gap: 1.6rem; }
-  .contact-text { padding: 1.4rem; }
 }
 
 /* Phone: one column, legible controls and no clipped images. */
@@ -134,10 +119,7 @@ h1.project-title span { display: block; max-width: 36ch; margin: 0.55rem auto 0;
   .navbar .nav-link { min-height: 44px; margin: 0; }
   .project-banner-image { height: 180px; }
   .project-heading { margin-top: 1.4rem; }
-  .project-intro { font-size: 1rem; }
-  .research-context { grid-template-columns: 1fr; gap: 0.75rem; margin-top: 2.5rem; padding-top: 2rem; }
-  .priorities-section { margin-top: 2.3rem; padding: 1.5rem; }
-  .research-goals ol { grid-template-columns: 1fr; gap: 1.4rem; }
+  .project-section { margin-top: 2rem; padding-top: 1.6rem; }
   .project-logos { gap: 1.6rem; grid-template-columns: 1fr; margin-top: 2rem; padding: 0.5rem 0; }
   .project-logo-box { height: 125px; }
   .project-logo-box img { max-width: 340px; }
@@ -145,8 +127,6 @@ h1.project-title span { display: block; max-width: 36ch; margin: 0.55rem auto 0;
   .participation-layout, .contact-layout { grid-template-columns: 1fr; gap: 1.8rem; }
   .participation-image { max-height: 420px; }
   .contact-image { max-width: 560px; height: 320px; margin: 0 auto; }
-  .contact-text { padding: 1.4rem; }
-  .field-resource { padding: 1.25rem; }
   .elmnet-map-column .leaflet, .elmnet-map-column .html-widget { height: clamp(360px, 65svh, 560px) !important; }
   .elmnet-layer-option { min-height: 44px; }
   .leaflet-control-zoom a { width: 40px; height: 40px; line-height: 40px; }
