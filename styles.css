@@ -51,6 +51,11 @@ h1.project-title span { display: block; max-width: 36ch; margin: 0.55rem auto 0;
 .section-heading h2 { margin-top: 0; }
 .context-copy { min-width: 0; }
 .context-copy p:last-child { margin-bottom: 0; }
+.featured-paper { margin-top: 3.2rem; padding: 1.8rem 0; border-top: 1px solid var(--elmnet-border); border-bottom: 1px solid var(--elmnet-border); }
+.featured-paper h2 { max-width: 65ch; margin-top: 0; font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.4; }
+.featured-paper p { max-width: 78ch; }
+.featured-paper .paper-meta { margin-bottom: 0.9rem; color: var(--elmnet-muted-text); font-size: 0.85rem; }
+.featured-paper p:last-child { margin-bottom: 0; }
 .priorities-section { margin-top: 3.2rem; padding: 2.2rem; border-radius: var(--elmnet-radius); background: var(--elmnet-muted-bg); }
 .priorities-section h2 { margin-top: 0; max-width: 30ch; }
 .research-goals ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 2.4rem; list-style: none; padding: 0; margin: 1.7rem 0 0; counter-reset: goals; }

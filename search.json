@@ -18,7 +18,7 @@
     "href": "data.html",
     "title": "Data",
     "section": "",
-    "text": "Explore the distribution of Ulmus laevis, selected environmental zones and the locations of available and planned tree-ring data. Use the layer controls to compare the different map layers."
+    "text": "Explore the distribution of Ulmus laevis, selected environmental zones and the locations of available and planned tree-ring data within ElmNET."
   },
   {
     "objectID": "index.html#why-european-white-elm-matters",
@@ -26,6 +26,13 @@
     "title": "\nElmNETA Europe-wide dendroecological network for Ulmus laevis Pall.\n",
     "section": "Why European white elm matters",
     "text": "Why European white elm matters"
+  },
+  {
+    "objectID": "index.html#growth-and-climate-relationships-of-european-white-elm-across-wet-forest-sites-an-exploratory-case-study-in-north-eastern-germany",
+    "href": "index.html#growth-and-climate-relationships-of-european-white-elm-across-wet-forest-sites-an-exploratory-case-study-in-north-eastern-germany",
+    "title": "\nElmNETA Europe-wide dendroecological network for Ulmus laevis Pall.\n",
+    "section": "Growth and climate relationships of European white elm across wet-forest sites: an exploratory case study in north-eastern Germany",
+    "text": "Growth and climate relationships of European white elm across wet-forest sites: an exploratory case study in north-eastern Germany\n\nBurger, Baumgart & Wilmking (2026)\n\nAn exploratory study of 156 trees at eight wet-forest sites in north-eastern Germany examines growth and climate relationships across mineral and organic soils. The findings provide a local benchmark and underline the need for comparisons across wider environmental gradients.\nView the article at Frontiers"
   },
   {
     "objectID": "index.html#from-local-records-to-a-european-perspective",
@@ -42,10 +49,10 @@
     "text": "Help build a European perspective on the growth and climate sensitivity of Ulmus laevis."
   },
   {
-    "objectID": "participation.html#your-records-can-make-a-difference",
-    "href": "participation.html#your-records-can-make-a-difference",
+    "objectID": "participation.html#data-contributions-and-sampling",
+    "href": "participation.html#data-contributions-and-sampling",
     "title": "Participation",
-    "section": "Your records can make a difference",
-    "text": "Your records can make a difference\nWe welcome collaboration with researchers, institutions and tree-ring laboratories throughout the species’ distribution range.\nYou can contribute existing tree-ring measurements or help expand the network by collecting new increment cores. Records from underrepresented regions and environmentally unusual locations—particularly dry sites—are especially valuable.\n\nAt least 15 sampled trees per site are required, ideally accompanied by site metadata and stand information.\n\nInterested in sharing data or sampling a new site? Contact the project coordinator to discuss a contribution."
+    "section": "Data contributions and sampling",
+    "text": "Data contributions and sampling\nWe welcome collaboration with researchers, institutions and tree-ring laboratories throughout the species’ distribution range.\nYou can contribute existing tree-ring measurements or help expand the network by collecting new increment cores. Records from underrepresented regions and environmentally unusual locations—particularly dry sites—are especially valuable.\n\nAt least 15 sampled trees per site are required, ideally accompanied by site metadata and stand information.\n\nTo contribute data or propose a sampling site, contact the project coordinator."
   }
 ]
