@@ -4,41 +4,48 @@
     "href": "contact.html",
     "title": "Contact",
     "section": "",
-    "text": "University of Greifswald\nGreifswald, Germany\nEmail: burger.a@posteo.de\nUniversity of Greifswald\nFor questions concerning ElmNET, participation, available tree-ring data, or potential study sites, please get in touch."
+    "text": "Have tree-ring records to share, a potential sampling site or a question about ElmNET? We would be glad to hear from you."
   },
   {
     "objectID": "contact.html#andreas-burger",
     "href": "contact.html#andreas-burger",
     "title": "Contact",
+    "section": "Andreas Burger",
+    "text": "Andreas Burger\nUniversity of Greifswald\nGreifswald, Germany\nburger.a@posteo.de\nPlease get in touch about participation, available tree-ring data, potential study sites or research collaboration.\nUniversity of Greifswald profile"
+  },
+  {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "Data",
     "section": "",
-    "text": "University of Greifswald\nGreifswald, Germany\nEmail: burger.a@posteo.de\nUniversity of Greifswald\nFor questions concerning ElmNET, participation, available tree-ring data, or potential study sites, please get in touch."
+    "text": "Explore the distribution of Ulmus laevis, selected environmental zones and the locations of available and planned tree-ring data. Use the layer controls to compare the different map layers."
   },
   {
-    "objectID": "index.html#project",
-    "href": "index.html#project",
-    "title": "\nElmNET: A Europe-wide Dendroecological Network for Ulmus laevis Pall.\n",
-    "section": "Project",
-    "text": "Project\nThis ILTER-funded project establishes a Europe-wide tree-ring network for Ulmus laevis to advance dendroecological research and strengthen the evidence base for monitoring, conservation, and forest management.\nElmNET will provide a harmonized dataset for assessing growth, vitality, and climate sensitivity across the species’ distribution range. Join ElmNET"
+    "objectID": "index.html#why-european-white-elm-matters",
+    "href": "index.html#why-european-white-elm-matters",
+    "title": "\nElmNETA Europe-wide dendroecological network for Ulmus laevis Pall.\n",
+    "section": "Why European white elm matters",
+    "text": "Why European white elm matters"
   },
   {
-    "objectID": "index.html#background",
-    "href": "index.html#background",
-    "title": "\nElmNET: A Europe-wide Dendroecological Network for Ulmus laevis Pall.\n",
-    "section": "Background",
-    "text": "Background\nDespite its wide distribution and ecological importance, Ulmus laevis remains poorly represented in dendroecological research, forest monitoring, and forest management. Unlike Ulmus glabra and Ulmus minor, which have been severely affected by Dutch elm disease, U. laevis appears comparatively resilient. However, evidence across its full distribution range is still limited.\nThe species occurs across a remarkably broad ecological gradient, including swamp forests and forested peatlands, riparian forests exposed to fluctuating water levels and periodic flooding, and comparatively dry forests with mineral soils, and wastelands.\nComparing tree-ring records from these contrasting environments will improve our understanding of how growth responds to climatic extremes, changing hydrological conditions, and other environmental pressures. It will also help determine whether these responses differ among regions, habitats, and populations."
-  },
-  {
-    "objectID": "index.html#goals",
-    "href": "index.html#goals",
-    "title": "\nElmNET: A Europe-wide Dendroecological Network for Ulmus laevis Pall.\n",
-    "section": "Goals",
-    "text": "Goals\nElmNET aims to:\n\nstrengthen collaboration and standardized data collection within the ILTER network and outside;\nbuild and harmonize a geographically extensive tree-ring network for Ulmus laevis;\ncompare growth and climate responses across regions, habitat types, and environmental zones;\nidentify vulnerable and resilient populations to support conservation and forest management."
+    "objectID": "index.html#from-local-records-to-a-european-perspective",
+    "href": "index.html#from-local-records-to-a-european-perspective",
+    "title": "\nElmNETA Europe-wide dendroecological network for Ulmus laevis Pall.\n",
+    "section": "From local records to a European perspective",
+    "text": "From local records to a European perspective\nElmNET aims to:\n\n\nConnect researchers. Strengthen collaboration and consistent data collection within the ILTER network and beyond.\nBuild a shared dataset. Bring together tree-ring records across the distribution range of Ulmus laevis.\nCompare ecological responses. Assess variation in growth and climate sensitivity among regions, habitats and environmental zones.\nInform conservation and management. Identify vulnerable and resilient populations to support decisions about the species’ future."
   },
   {
     "objectID": "participation.html",
     "href": "participation.html",
     "title": "Participation",
     "section": "",
-    "text": "We actively welcome collaboration with researchers, institutions, and tree-ring laboratories throughout the distribution range of Ulmus laevis.\nContributions may consist of previously measured tree-ring series or newly collected increment cores. Sites from underrepresented regions and environmentally unusual locations, particularly dry sites, are especially valuable for the network.\nAt least 15 sampled trees per site are required, ideally accompanied by metadata and stand information.\nResearchers interested in contributing data or sampling additional sites are invited to contact the project coordinator.\n\n\n\n\n\n\nElm species identification (guide in German):\nIdentification guide for the three native elm species"
+    "text": "Help build a European perspective on the growth and climate sensitivity of Ulmus laevis."
+  },
+  {
+    "objectID": "participation.html#your-records-can-make-a-difference",
+    "href": "participation.html#your-records-can-make-a-difference",
+    "title": "Participation",
+    "section": "Your records can make a difference",
+    "text": "Your records can make a difference\nWe welcome collaboration with researchers, institutions and tree-ring laboratories throughout the species’ distribution range.\nYou can contribute existing tree-ring measurements or help expand the network by collecting new increment cores. Records from underrepresented regions and environmentally unusual locations—particularly dry sites—are especially valuable.\n\nAt least 15 sampled trees per site are required, ideally accompanied by site metadata and stand information.\n\nInterested in sharing data or sampling a new site? Contact the project coordinator to discuss a contribution."
   }
 ]
