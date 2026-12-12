@@ -163,7 +163,6 @@ h1.project-title strong { font-weight: 800; }
 }
 .elmnet-layer-source a { color: inherit; text-decoration-color: #aab3bb; }
 .elmnet-layer-source a:hover, .elmnet-layer-source a:focus-visible { color: var(--elmnet-link); }
-.elmnet-layer-source-note { display: block; margin-top: 0.25rem; }
 .elmnet-layer-option {
   display: grid !important;
   grid-template-columns: 1.05rem 1.4rem minmax(0, 1fr);
