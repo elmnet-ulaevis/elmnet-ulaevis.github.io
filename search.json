@@ -21,25 +21,18 @@
     "text": "Explore the distribution of Ulmus laevis, selected environmental zones and the locations of available and planned tree-ring data within ElmNET."
   },
   {
-    "objectID": "index.html#background",
-    "href": "index.html#background",
+    "objectID": "index.html#why-european-white-elm-matters",
+    "href": "index.html#why-european-white-elm-matters",
     "title": "\nElmNETA Europe-wide dendroecological network for Ulmus laevis Pall.\n",
-    "section": "Background",
-    "text": "Background\nDespite its wide distribution and ecological importance, Ulmus laevis remains poorly represented in dendroecological research and forest monitoring. Unlike Ulmus glabra and Ulmus minor, which have been severely affected by Dutch elm disease, U. laevis appears comparatively resilient. Evidence across its full distribution range, however, remains limited.\nThe species occurs across a broad ecological gradient: swamp forests and forested peatlands, riparian forests shaped by fluctuating water levels and periodic flooding, comparatively dry forests on mineral soils, and disturbed habitats.\nComparing tree-ring records from these environments will help us understand how growth responds to climatic extremes, hydrological change and other environmental pressures—and whether those responses differ among regions, habitats and populations."
+    "section": "Why European white elm matters",
+    "text": "Why European white elm matters"
   },
   {
-    "objectID": "index.html#research-goals",
-    "href": "index.html#research-goals",
+    "objectID": "index.html#from-local-records-to-a-european-perspective",
+    "href": "index.html#from-local-records-to-a-european-perspective",
     "title": "\nElmNETA Europe-wide dendroecological network for Ulmus laevis Pall.\n",
-    "section": "Research goals",
-    "text": "Research goals\nElmNET aims to:\n\nConnect researchers. Strengthen collaboration and consistent data collection within the ILTER network and beyond.\nBuild a shared dataset. Bring together tree-ring records across the distribution range of Ulmus laevis.\nCompare ecological responses. Assess variation in growth and climate sensitivity among regions, habitats and environmental zones.\nInform conservation and management. Identify vulnerable and resilient populations to support decisions about the species’ future."
-  },
-  {
-    "objectID": "index.html#related-research",
-    "href": "index.html#related-research",
-    "title": "\nElmNETA Europe-wide dendroecological network for Ulmus laevis Pall.\n",
-    "section": "Related research",
-    "text": "Related research\nGrowth and climate relationships of European white elm across wet-forest sites: an exploratory case study in north-eastern Germany\n\nBurger, Baumgart & Wilmking (2026) · Frontiers"
+    "section": "From local records to a European perspective",
+    "text": "From local records to a European perspective\nElmNET aims to:\n\n\nConnect researchers. Strengthen collaboration and consistent data collection within the ILTER network and beyond.\nBuild a shared dataset. Bring together tree-ring records across the distribution range of Ulmus laevis.\nCompare ecological responses. Assess variation in growth and climate sensitivity among regions, habitats and environmental zones.\nInform conservation and management. Identify vulnerable and resilient populations to support decisions about the species’ future."
   },
   {
     "objectID": "participation.html",
@@ -53,6 +46,6 @@
     "href": "participation.html#data-contributions-and-sampling",
     "title": "Participation",
     "section": "Data contributions and sampling",
-    "text": "Data contributions and sampling\nWe welcome collaboration with researchers, institutions and tree-ring laboratories throughout the species’ distribution range.\nYou can contribute existing tree-ring measurements or help expand the network by collecting new increment cores. Records from underrepresented regions and environmentally unusual locations—particularly dry sites—are especially valuable.\nAt least 15 sampled trees per site are required, ideally accompanied by site metadata and stand information.\nTo contribute data or propose a sampling site, contact the project coordinator.\n\nIdentification guide for the three native elm species (PDF, in German)"
+    "text": "Data contributions and sampling\nWe welcome collaboration with researchers, institutions and tree-ring laboratories throughout the species’ distribution range.\nYou can contribute existing tree-ring measurements or help expand the network by collecting new increment cores. Records from underrepresented regions and environmentally unusual locations—particularly dry sites—are especially valuable.\n\nAt least 15 sampled trees per site are required, ideally accompanied by site metadata and stand information.\n\nTo contribute data or propose a sampling site, contact the project coordinator.\n\nIdentification guide for the three native elm species (PDF, in German)"
   }
 ]
