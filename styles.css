@@ -156,11 +156,14 @@ h1.project-title strong { font-weight: 800; }
 }
 .elmnet-layer-source {
   display: block;
-  margin: 0 0 0.6rem;
-  color: var(--elmnet-link);
-  font-size: 0.78rem;
-  line-height: 1.4;
+  margin: 0.55rem 0 0;
+  color: var(--elmnet-muted-text);
+  font-size: 0.72rem;
+  line-height: 1.5;
 }
+.elmnet-layer-source a { color: inherit; text-decoration-color: #aab3bb; }
+.elmnet-layer-source a:hover, .elmnet-layer-source a:focus-visible { color: var(--elmnet-link); }
+.elmnet-layer-source-note { display: block; margin-top: 0.25rem; }
 .elmnet-layer-option {
   display: grid !important;
   grid-template-columns: 1.05rem 1.4rem minmax(0, 1fr);
@@ -223,17 +226,6 @@ h1.project-title strong { font-weight: 800; }
 }
 .leaflet-control-zoom a { text-decoration: none; }
 .leaflet-popup-content { margin: 0.8rem 1rem; line-height: 1.4; }
-.elmnet-map-sources {
-  margin-top: 1.25rem;
-  padding-top: 0.9rem;
-  border-top: 1px solid var(--elmnet-border);
-  color: var(--elmnet-muted-text);
-  font-size: 0.78rem;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-.elmnet-map-sources p { margin-bottom: 0.65rem; }
-.elmnet-map-sources [id] { scroll-margin-top: 5rem; }
 
 /* Tablet: controls below the map, in three columns when space permits. */
 @media (max-width: 1199.98px) {
